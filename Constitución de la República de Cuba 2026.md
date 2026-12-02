@@ -5089,6 +5089,8 @@ Para proteger al ciudadano contra acusaciones falsas de violencia física (como 
 
     - Se establece el Servicio Militar Profesional Voluntario (SMPV).
 
+    a) **Doctrina Orgánica de Cuadros Escalables:** Las Fuerzas Armadas se estructurarán en tiempo de paz como un núcleo profesional compacto de alta cualificación técnica y táctica. Cada grado de la escala jerárquica, desde la tropa profesional hasta la oficialidad superior, será instruido y certificado para asumir el mando de unidades de nivel superior, garantizando la capacidad de encuadramiento orgánico, absorción y multiplicación del pie de fuerza ante la movilización de las Milicias Municipales de Reserva (Artículo 21.4) o la activación de la Leva Nacional en supuestos de Defensa Existencial (Artículo 99.1).
+
 2. Sin perjuicio de lo anterior, la República podrá proyectar su fuerza militar fuera del territorio nacional bajo las estrictas condiciones de necesidad estratégica, legítima defensa preventiva o compromisos de seguridad colectiva definidos en el Artículo 99.3.
 
 3. **De la Edad de Responsabilidad Armada y la Simetría de Derechos.**\
@@ -5100,17 +5102,11 @@ La República proscribe el uso de menores de edad en cualquier función de comba
 
     c)  **Inviolabilidad de la Minoría:** El entrenamiento militar previo a los 21 años será de carácter estrictamente cívico, voluntario y académico ( Art. 21.6), quedando prohibido el despliegue de ciudadanos menores a esta edad en situaciones de fuego activo o riesgo biológico, incluso bajo su consentimiento.
 
-4. De la Doctrina de Defensa Estratégica y el Instituto de Estudios Superiores de Disuasión Asimétrica. Se establece que la formación del Estado Mayor y los mandos superiores se orientará al dominio de la disuasión asimétrica y la respuesta estratégica no lineal.
+4.  **De la Pluralidad Doctrinal Multidimensional y el Sistema de Centros de Estudios Superiores de la Guerra:** La doctrina militar de la República se fundamentará en la preparación integral para todos los dominios y modalidades de conflicto armado, abarcando operaciones convencionales de armas combinadas, defensa naval y aeroespacial, logística estratégica, guerra electrónica, ciberdefensa y disuasión asimétrica. Queda proscrita la sujeción rígida del pensamiento estratégico nacional a una doctrina única excluyente.
 
     a)  **Principio de Veracidad Institucional y Estratagema Operativa Externa:** Se establece la estricta obligación de veracidad, transparencia y rendición de cuentas del estamento militar ante las instituciones de control de la República (TAT, TDC). En el ámbito de las operaciones tácticas y de inteligencia frente a amenazas externas declaradas por el Congreso, las Fuerzas Armadas quedan facultadas para el empleo de la estratagema, la compartimentación de información y el camuflaje operativo de conformidad con el Derecho Internacional de los Conflictos Armados.
 
-    b)  **El Instituto de Entropía Estratégica (IEE):** Se crea el IEE como órgano de grado superior para oficiales de carrera. Su currículo es secreto de Estado y se centrará en:
-
-        i.  **Pensamiento No-Lineal:** Resolución de problemas mediante la ruptura de patrones.
-
-        ii. **Guerra de Información y Algoritmos:** El uso de la verdad material del RNS como señuelo para el enemigo.
-
-        iii. **Soberanía de Decisión:** Entrenamiento para operar en condiciones de \"Cero Comunicación\", donde cada oficial debe ser capaz de rediseñar la estrategia en el campo sin esperar al Mando Central.
+    b)  **Sistema de Centros de Estudios Superiores de la Guerra:** La formación de la oficialidad, el Estado Mayor y los especialistas de defensa se ejecutará a través de una red plural de academias de armas, escuelas navales y aeroespaciales, institutos de ingeniería militar y centros de estudios estratégicos superiores, incluyendo unidades especializadas en disuasión asimétrica y guerra de algoritmos. El contenido de las cátedras de doctrina táctica avanzada y planeamiento operacional poseerá carácter clasificado bajo custodia de Capa Gamma, centrándose en la conducción multidimensional, el pensamiento no lineal y la autonomía táctica del mando en escenarios de incomunicación.
 
     c)  **Evaluación por Resultados (Post-Factum):** Una vez terminada una operación militar, el TAT auditará la telemetría grabada (Art. 98.2). El oficial no será juzgado por haber \"engañado\" (eso es su oficio), sino por si su engaño cumplió con la **Pureza de las Armas** (protección de civiles y proporcionalidad).
 
@@ -5126,32 +5122,15 @@ La República proscribe el uso de menores de edad en cualquier función de comba
 
     d)  **Protocolo de Destrucción de Descarte:** Cualquier información privada de un ciudadano no investigado que sea capturada de forma incidental durante una operación legal de inteligencia (Daño Colateral de Datos), deberá ser purgada irreversiblemente del sistema en un plazo máximo de veinticuatro (24) horas, bajo supervisión automatizada del Tribunal de Arbitraje Técnico (TAT).
 
-6. **Autarquía Tecnológica de Defensa:** La República proscribe la dependencia exclusiva de proveedores extranjeros para el mantenimiento y operatividad de sus sistemas de defensa críticos. Se establece el Mandato de Innovación Asimétrica: el presupuesto de defensa priorizará el desarrollo interno de tecnologías de ciberdefensa, drones y sistemas de interceptación (u otras que el avance de la tecnología hagan imperativos para la defensa nacional). Ningún tratado internacional podrá limitar la capacidad nacional de desarrollar su propia ciencia armamentística para la salvaguarda de su soberanía.
+6. **Autarquía Tecnológica de Defensa:** La República proscribe la dependencia exclusiva de proveedores extranjeros para el mantenimiento y operatividad de sus sistemas de defensa críticos. Autarquía Tecnológica de Defensa: La República proscribe la dependencia exclusiva de proveedores extranjeros para el mantenimiento y operatividad de sus sistemas de defensa críticos. **Se establece el Mandato de Soberanía Tecnológica de Defensa:** la política de equipamiento priorizará el desarrollo y sostenimiento interno tanto de capacidades convencionales esenciales (armamento terrestre, sistemas navales y aeroespaciales, munición, óptica y defensa aérea) como de tecnologías avanzadas de ciberdefensa, guerra electrónica, sistemas autónomos e interceptación, adecuándose a la evolución científica de cada época. Ningún tratado internacional podrá limitar la capacidad nacional de desarrollar su propia ciencia armamentística para la salvaguarda de su soberanía.
 
-7. Del Presupuesto de Innovación Estratégica y la Participación de la Inteligencia Particular.\
-La República reconoce que la superioridad tecnológica es la garantía de la paz y el ahorro de vidas en el combate (Art. 96.4.d). Para evitar el estancamiento burocrático de la ciencia de defensa, se establece el **Fondo de Innovación Asimétrica (FIA)**:
+7. **De la Investigación Orgánica Militar, la Contratación por Concursos y la Iniciativa Privada de Defensa:** La superioridad científica y material constituye el pilar de la disuasión y la preservación de vidas en combate (Art. 96.4.d). El desarrollo tecnológico para la defensa nacional se ejecutará mediante tres cauces financieros y operativos autónomos e incompatibles entre sí:
 
-a)  **Independencia Presupuestaria:** El FIA es una partida presupuestaria de rango constitucional, separada e independiente del presupuesto ordinario de mantenimiento de las Fuerzas de Salvaguarda.
+    a) **Investigación y Desarrollo Orgánico de las Fuerzas Armadas:** Las Fuerzas Armadas ostentan la potestad y el mandato permanente de investigar, diseñar, ensayar y perfeccionar sistemas de armas, doctrinas tácticas y equipamiento mediante sus propios centros de estudios, laboratorios e institutos técnicos militares, utilizando partidas específicamente asignadas dentro de su presupuesto ordinario de Defensa.
 
-    i.  El Congreso de la República fijará anualmente el monto del FIA como un porcentaje del Producto Interno Bruto (PIB), el cual será intocable por el Poder Ejecutivo para gastos corrientes o salarios militares.
+    b) **Concursos y Contratos de Desarrollo Tecnológico Militar:** Cuando los requerimientos operacionales excedan la capacidad orgánica instalada, el Mando Militar queda facultado para convocar concursos abiertos o clasificados por razones de seguridad nacional, asignando presupuestos específicos del ramo de Defensa mediante contratos por desempeño a universidades nacionales, centros científicos, Sociedades Anónimas de Capital Abierto (SACA) o empresas particulares. Las auditorías financieras de estos contratos observarán la trazabilidad del gasto de Capa Alfa y la reserva de especificaciones técnicas de Capa Gamma (Art. 46.3).
 
-    ii. La gestión técnica de este fondo recae exclusivamente en el Tribunal de Arbitraje Técnico (TAT) y el CNSPOC, quienes definirán los **Objetivos de Soberanía Tecnológica** (ej. ciberdefensa, propulsión, inteligencia artificial, bioseguridad).
-
-b)  **La Regla del Cincuenta por Ciento (50% Particular):** Para garantizar la agilidad y la competitividad en la innovación, la distribución del FIA se regirá por el Principio de Participación Ciudadana:
-
-    i.  **Reserva de Innovación Privada:** Al menos el **cincuenta por ciento (50%)** del presupuesto anual del FIA deberá adjudicarse mediante licitaciones ciegas (Art. 44.7) a investigadores particulares, científicos independientes, laboratorios universitarios o **Sociedades de Emprendimiento Particular (SEP)**.
-
-    ii. **Incentivo por Riesgo:** El Estado financiará el riesgo de la investigación, permitiendo que el innovador particular mantenga la propiedad intelectual de sus patentes, otorgando a la República una **Licencia de Uso Perpetua e Irrevocable** para fines de defensa nacional.
-
-    iii. **Fomento a la \"Cultura Startup\" de Defensa:** El FIA priorizará proyectos que demuestren capacidad de aplicación rápida y arquitectura modular, evitando (pero no prohibiendo) los megaproyectos centralizados que inmovilizan el capital.
-
-c)  **Clasificación y Trazabilidad (Capa Gamma):** Dada la naturaleza sensible de la investigación:
-
-    i.  El detalle técnico de los proyectos financiados por el FIA será resguardado en la **Capa Gamma (Bóveda de Estado)**.
-
-    ii. Sin embargo, el monto asignado, el beneficiario y los hitos de cumplimiento fáctico serán públicos en la **Capa Alfa**, permitiendo que el ciudadano audite el costo-beneficio de la defensa sin comprometer el secreto militar.
-
-d)  **Proscripción del Monopolio Estatal de la Idea:** Queda prohibido a las Fuerzas de Salvaguarda obligar a un innovador particular a integrarse en las estructuras militares para recibir financiamiento. El Estado compra el resultado técnico, no la autonomía del científico.
+    c) **Investigación y Desarrollo Privado a Costo y Riesgo Propio:** Toda persona natural, laboratorio independiente, SACA o Sociedad de Emprendimiento Particular (SEP) goza de plena libertad para realizar investigaciones y desarrollar tecnologías de defensa financiadas íntegramente con capital privado y bajo su exclusivo riesgo comercial, sin derecho a subsidio ni asignación presupuestaria obligatoria del Estado. Los desarrolladores conservarán la titularidad de sus patentes, pudiendo ofertar el producto terminado a las Fuerzas Armadas en libre concurrencia o exportarlo bajo estricta sujeción a los controles, licencias y trazabilidad del Artículo 101.5.
 
 ------------------------------------------------------------------------
 
@@ -5426,6 +5405,12 @@ En el caso extremo de activación de la Leva Nacional por amenaza de extinción 
         ii. **Inviolabilidad de la SACA y Continuidad Operativa:** Dado el carácter estratégico de la SACA como infraestructura crítica del país, la comisión de delitos por parte de su cadena de mando no conllevará la liquidación o confiscación de la entidad. Ante la detección de ilícitos, el Tribunal de Arbitraje Técnico (TAT) ordenará la **Remoción Fulminante y Permanente de la totalidad de la Junta Directiva y la Gerencia**.
 
         iii. **Intervención Técnica:** El TAT y el CNSPOC asumirán la gestión transitoria de la entidad con el único fin de auditar los procesos y convocar, en un plazo no mayor a sesenta (60) días, a un Sorteo Técnico de nuevos directivos según el padrón de méritos académicos y éticos del Consejo de Decanos. Los derechos de los accionistas particulares no involucrados en el delito (Acciones de Mercado) y el Núcleo Soberano (Acciones Soberanas del Pueblo) permanecerán intactos, garantizando la continuidad de la industria de defensa nacional.
+
+6. De la Política de Estado de Expansión Progresiva de la Base Industrial de Defensa Nacional: Conforme el desarrollo económico de la República, la consolidación del Índice de Estructura de Capital (IEC, Art. 38.12) y el superávit fiscal auditado por el Tribunal de Arbitraje Técnico (TAT) lo permitan, constituye una Política de Estado obligatoria la ampliación progresiva, planificada y tecnificada de la Base Industrial de Defensa Nacional.
+
+    a) Escalonamiento por Capacidad Real: La expansión abarcará de forma gradual la manufactura estratégica, metalurgia de precisión, propulsión, munición, sistemas navales, aeroespaciales y electrónica militar, evitando comprometer en las fases económicas iniciales los recursos destinados a la estabilización de la infraestructura civil vital.
+
+    b) Delimitación Estricta de Objeto y Blindaje Anti-Mercantil: La ampliación de la industria militar estatal o mixta se circunscribirá exclusivamente a la producción de material bélico, sistemas de defensa nacional y tecnología dual de interés estratégico bajo auditoría técnica del TAT. Queda terminantemente prohibido invocar esta política de expansión para reconstituir entidades mercantiles de giro civil, comercial, turístico o financiero bajo control militar, rigiendo en todo tiempo la proscripción absoluta establecida en el numeral 1 de este artículo.
 
 ------------------------------------------------------------------------
 
@@ -7837,6 +7822,9 @@ La apertura a pruebas supletorias (Transitoria Segunda) exige una defensa implac
     a)  Se establece el protocolo de 'Amnistía Técnica' para funcionarios de base, ingenieros de red, médicos y personal de infraestructura que, aun trabajando para el Estado anterior, no cometieron delitos de sangre.
 
     b)  Estos técnicos serán reintegrados bajo supervisión del TAT para preservar la memoria física de los sistemas (tuberías, cableado, registros manuales), garantizando que la reconstrucción no parta de una ceguera operativa.
+
+4. Preservación, Depuración y Reconversión de las Instituciones Docentes y Técnicas Militares: Queda proscrita la disolución indiscriminada o el desmantelamiento físico de las academias militares, escuelas navales, escuelas de aviación, institutos técnicos militares, polígonos de ensayo y centros de investigación científica de defensa preexistentes en el territorio nacional.
+Dichas instituciones serán sometidas de forma inmediata a un proceso de depuración ideológica integral, extirpando toda estructura comisarial, cátedra de adoctrinamiento partidista o subordinación al régimen anterior conforme al numeral 1. Preservando su acervo técnico, infraestructura académica y personal técnico amnistiado bajo el numeral 3, serán reconvertidas orgánicamente para integrar el Sistema de Centros de Estudios Superiores de la Guerra y la base técnica de investigación militar regulados en el Artículo 96.
 
 ## DISPOSICIÓN TRANSITORIA SÉPTIMA: De la Disolución de Entidades y Asignación de Acciones.
 

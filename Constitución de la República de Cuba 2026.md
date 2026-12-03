@@ -1946,11 +1946,13 @@ La República reconoce que la experiencia, la voz, el texto y las decisiones del
 
     b)  El Estado ejecutará la confiscación de las Acciones de Mercado (AM) o Capa de Capital de Maniobra de los empleadores culpables, indemnizando a la víctima con el lucro cesante de cinco (5) años. El mercado es un espacio civil y laico; toda coacción laboral basada en motivos de fe acarreará la responsabilidad civil objetiva e indemnización integral a favor del trabajador.
 
-9. **Primacía de la Ejecución Cívica en el Bienestar:** El Estado Nacional reconoce que las comunidades de fe y organizaciones civiles poseen una eficiencia superior en la gestión de la compasión humana.
-
-    a)  Se establece el principio de **\'Preferencia de Gestión Solidaria\'**. Ante una necesidad social detectada por el RNS, el Municipio priorizará la transferencia de recursos del Fondo de Auxilio Mutuo hacia instituciones cívicas o religiosas acreditadas para que estas ejecuten la ayuda, limitándose el Estado a la auditoría técnica de resultados.
-
-    b)  El Estado no compite con la caridad; la potencia y la financia.
+9. **Primacía de la Ejecución Civil Laica y Neutralidad en la Gestión Solidaria:** El Estado reconoce la superioridad operativa de la sociedad civil frente a la burocracia estatal en la ejecución de la asistencia humana, sujetando toda delegación o financiamiento social al estricto cumplimiento del principio de separación establecido en el numeral 2 de este artículo:
+    
+    a) **Prohibición de Transferencia Tributaria Directa a Entidades Confesionales:** Cuando el Municipio contrate o delegue la administración y entrega de recursos tributarios provenientes del Fondo de Auxilio Mutuo (Artículo 62), la adjudicación se realizará mediante evaluación ciega y concurrencia pública exclusivamente a favor de organizaciones civiles sin fines de lucro de carácter estrictamente laico y apolítico, limitándose el órgano municipal a la auditoría técnica de resultados. Queda prohibida la transferencia directa de fondos públicos de origen fiscal a iglesias, denominaciones o entidades religiosas para la ejecución de programas municipales de asistencia.
+    
+    b) **Libertad de Elección en Bonos de Demanda y Proscripción del Condicionamiento Doctrinal:** Sin perjuicio de lo dispuesto en el inciso anterior, cuando el auxilio material se instrumentalice mediante títulos de crédito o bonos directos asignados a la persona natural beneficiaria en el RNS, el ciudadano conservará la libertad absoluta de canjearlos ante centros asistenciales, albergues o comedores acreditados, sean de gestión civil laica o confesional, bajo estricta igualdad técnica ante el TAT. Queda terminantemente prohibido a cualquier entidad receptora de bonos ciudadanos condicionar la entrega de alimento, refugio o asistencia a la participación en ritos, instrucción religiosa o actos de proselitismo, bajo pena de exclusión inmediata del sistema y restitución íntegra de los fondos percibidos.
+    
+    c) **Fomento Neutral de la Beneficencia Privada:** El Estado no compite con la caridad privada voluntaria ni asume su tutela doctrinal; garantiza su libre desarrollo mediante el régimen objetivo de deducibilidad de contribuciones privadas previsto en el Artículo 25.5 y el Artículo 62.3, preservando la absoluta separación patrimonial entre el Tesoro Público y las organizaciones de fe.
 
 10. **Soberanía de los Cuerpos Intermedios:** Se reconoce la personalidad jurídica pre-estatal de las organizaciones civiles, religiosas y de beneficencia.
 

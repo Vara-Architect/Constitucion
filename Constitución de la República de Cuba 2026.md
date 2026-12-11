@@ -923,9 +923,10 @@ c)  **Soberanía de los Afectos:** Ninguna autoridad municipal podrá restringir
 
         ii. Sello de Lectura fáctica: El RNS registrará un Log de Instrucción vinculado a la biometría del extranjero. Este log constituye la prueba jurídica de que la información fue entregada y visualizada en el idioma del usuario.
 
-        iii. Validez de la Sanción: Una vez que el dispositivo registra la visualización del manual de instrucciones (Art. 17.5.e.i), el extranjero queda legalmente sujeto a la Presunción de Conocimiento Total. A partir de ese instante, la \"ignorancia de la ley\" queda anulada como argumento de defensa ante el TAT o los Tribunales Municipales.
+        iii. Alcance de la Presunción de Conocimiento: Una vez que el dispositivo registra la visualización del manual de instrucciones (Art. 17.5.e.i), el extranjero queda legalmente sujeto a la presunción de conocimiento respecto de las normas penales generales, el orden público, las reglas básicas de tránsito, la seguridad física y las obligaciones tributarias sustantivas del Impuesto Único (Flat Tax) expuestas en dicho módulo, sin que respecto de estas materias esenciales pueda alegarse ignorancia como eximente.
 
-        iv. Actualización Geográfica: Si el extranjero se desplaza a un municipio con ordenanzas especiales, el dispositivo emitirá una Notificación Push de Legalidad Local. El ignorar la notificación se tipificará como Negligencia Táctica en caso de que la persona infrinja la ley en dicho sitio.
+        iv. Actualización Geográfica y Garantía de Aviso Previo (Hatrá'á) en Ordenanzas Locales: Al desplazarse el extranjero hacia un municipio regido por ordenanzas administrativas o regulatorias especiales, el sistema emitirá una notificación informativa de legalidad local. La mera emisión técnica de una alerta electrónica hacia el dispositivo móvil no constituirá por sí sola presunción de dolo ni negligencia sancionable en ausencia de acuse de lectura activa y plazo razonable de adecuación, o de señalización física visible y comprensible en los accesos territoriales.
+        Ante la primera infracción leve a una ordenanza municipal especial que no cause daño físico ni perjuicio patrimonial a terceros, las autoridades locales aplicarán obligatoriamente el protocolo de Aviso Educativo y Margen de Recapacitación consagrado en los Artículos 150.3 y 151.1 antes de imponer sanciones pecuniarias.
 
 ------------------------------------------------------------------------
 
@@ -980,6 +981,14 @@ La naturalización no es un proceso administrativo de tiempo, sino un acto de Tr
 
 4. **De la Integración de la Diáspora en la Reconstrucción:** La República reconoce a los hijos y nietos de la Diáspora como parte integrante de la Nación. El sistema facilitará su retorno y acceso a la función pública técnica, priorizando su linaje histórico sobre su estatus migratorio previo. El Registro Nacional Soberano (RNS) habilitará una **Capa de Validación de Ancestros** para simplificar la acreditación del linaje soberano sin necesidad de trámites burocráticos extranjeros.
 
+5. **De la Plenitud de Asimilación y la Acción Soberana Vitalicia por Arraigo Laboral (15 Años):** El ciudadano por naturalización que acredite en el Registro Nacional Soberano (RNS) un total acumulado de quince (15) años de actividad laboral o productiva lícita y tributación efectiva del Flat Tax en el territorio nacional —computándose dentro de dicho término los años de residencia productiva previos a su naturalización—, sin haber sido condenado por delitos graves ni sancionado bajo el Artículo 109, alcanzará de pleno derecho la condición de Plenitud de Asimilación.
+    
+    a) Dotación No Dilutiva desde la Reserva Generacional: Al perfeccionarse la Plenitud de Asimilación, el titular recibirá gratuitamente una (1) Acción Soberana (AS) de carácter vitalicio, proveniente exclusivamente de la Reserva Generacional administrada por el Fideicomiso Nacional de Pensiones (Artículo 123) o de nuevas emisiones por Mitosis Productiva (Artículo 122.4.a), quedando proscrita cualquier emisión artificial que reduzca el flujo de Mínimo Vital de los titulares preexistentes.
+    
+    b) Carácter Personalísimo y No Heredable (Reversión al Fideicomiso): El título de propiedad de esta Acción Soberana es estrictamente vitalicio y no heredable. Al fallecimiento del titular naturalizado, la nuda propiedad de la acción revertirá automáticamente a la Reserva Generacional del Fideicomiso Nacional de Pensiones para su reasignación a las nuevas generaciones cubanas por nacimiento.
+    
+    c) Salvaguarda de Usufructo Vitalicio de Viudedad: La reversión dispuesta en el inciso anterior quedará sujeta únicamente al Usufructo Soberano de Viudedad sobre la Capa A (Mínimo Vital - 30%) a favor del cónyuge supérstite residente unido mediante Contrato de Unión Soberana conforme a los requisitos y filtros de arraigo del Artículo 119.4.b–d. Extinguido dicho usufructo por deceso del sobreviviente, la totalidad del título y sus flujos retornarán de forma íntegra al Fideicomiso Nacional de Pensiones.
+
 ------------------------------------------------------------------------
 
 ## Artículo 20. De la Extranjería y la Estricta Reciprocidad Internacional.
@@ -1016,6 +1025,12 @@ La naturalización no es un proceso administrativo de tiempo, sino un acto de Tr
 
     b)  **Preferencia Soberana:** Durante el bloqueo, la poca infraestructura disponible se reserva exclusivamente para el crecimiento demográfico natural de los ciudadanos cubanos. El extranjero no puede competir por recursos en escasez contra el ciudadano originario.
 
+    c) **Inmunidad por Reunificación del Núcleo Familiar Directo:** El bloqueo automático de permisos de residencia por descenso del Índice de Estabilidad Vital (IEV) dispuesto en el inciso a) no será oponible ni impedirá el ingreso y radicación de:
+
+        i. El cónyuge extranjero unido mediante Contrato de Unión Soberana (Art. 59.13.b) y los hijos menores de edad dependientes de todo ciudadano cubano por nacimiento, adhesión o naturalización.
+
+        ii. El cónyuge extranjero unido mediante Contrato de Unión Soberana con vigencia mínima previa de doce (12) meses o descendencia en común, y los hijos menores de edad dependientes de todo residente extranjero legal y activo bajo el numeral 4, siempre que la unidad familiar cuente con domicilio registrado en la demarcación y solvencia propia conforme al numeral 9, sin generar demanda asistencial sobre el municipio.
+
 4. **Del Visado de Rendimiento y la Extinción por Inactividad:** La residencia extranjera en la República no es un estatus vitalicio, es un Contrato de Productividad Continuada.
 
     a) **Vinculación Fiscal y Principio de Autosuficiencia:** Todo permiso de residencia laboral, técnica o de inversión está vinculado algorítmicamente en el RNS al principio de sostenibilidad económica y no gravamen del erario público.
@@ -1030,7 +1045,7 @@ La naturalización no es un proceso administrativo de tiempo, sino un acto de Tr
 
         iv. Autosuficiencia Patrimonial Garantizada: Depósito bancario de fondos propios equivalentes a doce (12) meses de la Canasta Básica de Vida (CBV).
 
-    Agotados los 120 días sin concurrir ninguna de estas cuatro causales de acreditación, el RNS activará la Escalera de Inserción del Artículo 20.9.e previa a cualquier medida de salida.
+    Agotados los 120 días sin concurrir ninguna de estas cuatro causales de acreditación, el RNS activará la Escalera de Inserción del Artículo 20.9.e previa a cualquier medida de salida. Quedan exceptuados de este reloj de caducidad los residentes extranjeros no naturalizados que alcancen la condición de Residente Veterano Arraigado o accedan a su retiro por capitalización conforme a lo dispuesto en el numeral 23 de este artículo.
 
     c)  **De la Pausa Algorítmica por Fuerza Mayor (Cláusula de Crisis Severa):** El Reloj de Caducidad de ciento veinte (120) días para residentes extranjeros no es un instrumento ciego. Se suspenderá automáticamente el conteo, sin pérdida de estatus migratorio, cuando el Registro Nacional Soberano (RNS) reciba certificación médica, policial o técnica de una Crisis Personal Severa. Se definen como tales, de manera estricta:
 
@@ -1048,7 +1063,7 @@ La naturalización no es un proceso administrativo de tiempo, sino un acto de Tr
         Queda terminantemente excluida del amparo de Fuerza Mayor (inciso anterior) cualquier crisis severa que haya sido provocada de manera dolosa por el propio individuo.\
         Si el TAT o el Cuerpo de Investigación (CICM) determinan que el residente extranjero **se ha autolesionado (mutilación física, amputación deliberada por desesperación), ha incendiado su propia propiedad, o ha escenificado un accidente** con el fin de evadir el reloj de caducidad o acceder a fondos de emergencia, la protección se anula de pleno derecho. El acto de dañar el propio vehículo biológico o patrimonio para defraudar a la Nación se tipifica como **Sabotaje Migratorio**, reactivando inmediatamente la deportación y ejecutando la incautación de bienes para resarcir los gastos médicos y logísticos incurridos por el Estado.
 
-5. **Incompatibilidad Absoluta con el Auxilio Público:** Se prohíbe el turismo de bienestar.
+5. **Incompatibilidad Absoluta con el Auxilio Público:** Salvo el régimen de retorno contributivo estricto establecido en el numeral 23 para residentes veteranos no naturalizados, se prohíbe el turismo de bienestar.
 
     a)  El acceso al Fondo Municipal de Auxilio Mutuo, Vouchers de Emergencia no vitales o cualquier red de caridad financiada por el contribuyente cubano, está **estrictamente vedado** para residentes extranjeros.
 
@@ -1062,15 +1077,19 @@ La naturalización no es un proceso administrativo de tiempo, sino un acto de Tr
 
         ii. **Excepción por Legítima Defensa y Arma de Circunstancia:** Queda terminantemente excluida de la tipificación de porte ilegal o infracción de seguridad la conducta del extranjero que, frente a un peligro inminente y letal derivado de una agresión ilegítima y no provocada contra su vida o la de terceros, tome y emplee de forma instantánea cualquier arma o instrumento disponible en el lugar de los hechos, única y exclusivamente mientras dure la necesidad estricta de neutralizar la amenaza (Artículos 20.1.b y 21.2).
 
-    b) Control Judicial Sumario: Para garantizar la legalidad internacional (Art. 13 PIDCP), la orden de expulsión requerirá la ratificación sumaria de un Juez de Garantías del TDC o del TAT en un plazo perentorio de veinticuatro (24) horas, basada en la telemetría del RNS. Confirmada la evidencia y descartada la legítima defensa, se ejecutará la salida inmediata y la confiscación patrimonial conforme a la ley.
+    b) Control Judicial Sumario: Para garantizar la legalidad internacional (Art. 13 PIDCP), la orden de expulsión requerirá la ratificación sumaria de un Juez de Garantías del TDC o del TAT en un plazo perentorio de veinticuatro (24) horas, basada en la telemetría del RNS. Confirmada la evidencia y descartada la legítima defensa, se ejecutará la salida inmediata del infractor, procediéndose al comiso exclusivo de los instrumentos o bienes de origen ilícito comprobado y a la ejecución patrimonial estrictamente necesaria para cubrir las indemnizaciones civiles por daños causados conforme al numeral 18, preservándose en todo caso el derecho del sancionado a liquidar y disponer del remanente de su patrimonio privado lícito.
 
 7. **Condición de Neutralidad del Residente Extranjero:** El extranjero residente en Cuba es un invitado bajo el Contrato de Productividad (Art. 20.4).
 
-    a) Queda estrictamente prohibida la participación de extranjeros en la dirección, organización o financiamiento de movimientos partidistas, o en manifestaciones que alteren el orden público de la República.
-
+    a) Alcance de la Neutralidad Política del Invitado: El extranjero residente se abstendrá de dirigir, organizar o financiar partidos políticos, facciones electorales o campañas destinadas a alterar el orden institucional de la República. La mera presencia pacífica o expresión individual de opinión cívica en el espacio público, sin violencia, coacción ni vínculo organizativo o financiero partidista, queda amparada por las garantías generales de expresión sin constituir causal de expulsión.
+        
         i. **Inviolabilidad de la Supervivencia Biológica:** La condición de neutralidad y la prohibición de alteración del orden público jamás podrán interpretarse en detrimento del derecho inalienable a la legítima defensa individual o de terceros frente a actos de agresión predatoria, asalto o violencia física no provocada. Repeler una agresión ilegítima no constituye alteración del orden público ni causa de expulsión.
 
-    b) La violación probada de la neutralidad política activa el procedimiento de Expulsión Expedita bajo Control Judicial Sumario (Art. 20.6.b).
+    b) Consecuencias Diferenciadas por Infracción:
+
+        i. Injerencia Partidista No Violenta: La participación probada en la dirección, organización o financiamiento de movimientos partidistas u operaciones políticas internas conllevará la revocación administrativa del permiso de residencia y la obligación de abandonar el país en un plazo ordenado de quince (15) días hábiles, conservando el sancionado la titularidad íntegra y libre disposición de su patrimonio privado lícito.
+
+        ii. Participación en Violencia o Disturbios Destructivos: La participación activa en alteraciones violentas del orden público, sabotajes o vandalismo durante manifestaciones activará de pleno derecho la Expulsión Expedita bajo Control Judicial Sumario del numeral 6.b, respondiendo el infractor únicamente por la reparación exacta de los daños materiales causados conforme al Artículo 20.18 y Artículo 150.10.a, sin confiscación general sobre sus bienes lícitos remanentes.
 
 8. **Del Tratado de Reciprocidad en Justicia Civil y Devolución de Activos:** La República de Cuba propondrá a la comunidad internacional la firma de \"Tratados de Transparencia Nodal\".
 
@@ -1082,7 +1101,8 @@ La naturalización no es un proceso administrativo de tiempo, sino un acto de Tr
 
 9. **Del Estatus Derivado de la Infancia Migrante, la Proporcionalidad de Servicios y la Unidad de Retorno:** La República reconoce la Soberanía de la Familia (Art. 59) como un principio universal que aplica tanto a nacionales como a extranjeros. Para garantizar la protección de los menores dependientes de ciudadanos extranjeros residentes, sin que esto constituya una carga parasitaria para el erario público ni un vacío legal de permanencia, se establece el **Protocolo de Accesoriedad Migratoria**:
 
-    a)  **Principio de Estatus Derivado:** Los menores de edad de nacionalidad extranjera que ingresen o residan en la República al amparo de sus progenitores o tutores legales poseerán una **Visa de Dependencia Biológica**. Estos menores quedan exentos del mandato de autosuficiencia y del \"Reloj de Caducidad por Inactividad\" de 120 días (Art. 20.4.b). Su estatus de legalidad está vinculado algorítmicamente y en tiempo real a la vigencia del Contrato de Productividad del titular principal (el progenitor).
+    a) **Principio de Estatus Derivado Familiar:** El cónyuge extranjero no incorporado directamente al mercado laboral —con independencia de su sexo, siempre que medie Contrato de Unión Soberana inscrito en el RNS—, así como los hijos menores de edad y los hijos mayores de edad solteros de hasta veinticinco (25) años que cursen de forma continua y dependiente estudios técnicos, preuniversitarios o superiores acreditados en el RNS, que ingresen o residan en la República al amparo del titular productivo principal, poseerán un Estatus de Dependencia Familiar.
+    Tanto el cónyuge dependiente como los menores y estudiantes dependientes acreditados quedan íntegramente exentos del mandato de productividad autónoma y del reloj de caducidad por inactividad de ciento veinte (120) días establecido en el numeral 4.b, rigiendo dicho cómputo exclusivamente sobre el titular que ejerce la actividad económica principal, a cuyo permiso vigente o prórrogas autorizadas permanecerá vinculado algorítmicamente el estatus del núcleo familiar en el RNS.
 
     b)  **Voucher Educativo y Sanitario por Aporte (Circuito Cerrado):** Los menores extranjeros tendrán garantizado el acceso al sistema educativo y de salud de la República. Sin embargo, en estricta aplicación de la prohibición de subsidio asimétrico (Art. 20.5), el financiamiento de sus Vouchers de Libertad (Educación y Salud) **provendrá directa y proporcionalmente del hecho ineludible del pago del Impuesto Único (Flat Tax) abonado por sus progenitores**. El extranjero financia la integración de su propia descendencia mediante su productividad activa registrada en el RNS.
 
@@ -1164,7 +1184,9 @@ La naturalización no es un proceso administrativo de tiempo, sino un acto de Tr
 
     b)  Prohibición de Retención de Dispositivos: Queda tipificado como Delito de Secuestro Civil la retención forzosa del pasaporte extranjero o del dispositivo PCSC-T (Art. 17.5) por parte de cualquier empleador o particular. El acceso a la identidad digital es un derecho humano biológico (Art. 3).
 
-    c)  El Periodo de Gracia por Despido: Si un extranjero es despedido, su reloj de 120 días (Art. 20.4) se inicia en el momento de la terminación del contrato, pero gozará de una Pausa de Búsqueda Activa de 60 días naturales adicionales si demuestra que el despido fue injustificado según el TAT. El Estado protege su derecho a encontrar un nuevo \"nodo\" de productividad.
+    c) **Periodo de Gracia por Cese Laboral, Prórrogas Digitales y Excepciones del TAT:** Al producirse la terminación del contrato laboral del trabajador extranjero principal, se iniciará el cómputo ordinario de ciento veinte (120) días establecido en el numeral 4.b. No obstante, cuando el cese no obedezca a falta disciplinaria grave dolosa o delito comprobado, el titular podrá solicitar de forma directa y automatizada a través de su Pasaporte de Ciudadanía Soberana (PCSC o PCSC-Temporal) hasta dos (2) prórrogas sucesivas de tres (3) meses (noventa días cada una), acreditando búsqueda activa de empleo o disponibilidad en el RNS y sosteniéndose con recursos propios sin acceso a auxilio público no contributivo conforme al numeral 5.
+    El cónyuge dependiente que no ejerza actividad económica principal —sea la esposa o el esposo— y los hijos menores de edad no quedarán sujetos de forma autónoma a este reloj de caducidad ni a sus prórrogas, conservando su permanencia lícita mientras dure la ventana habilitada del titular.
+    Adicionalmente, el Tribunal de Arbitraje Técnico (TAT) queda facultado para autorizar excepciones y ampliaciones puntuales atendiendo a las circunstancias singulares de cada caso concreto, con arreglo estricto a los supuestos objetivos, criterios técnicos y procedimientos que determine su ley orgánica y reglamento operativo externo.
 
 11. Prohibición de Privilegio Asimétrico: Se prohíbe terminantemente al Estado otorgar incentivos, exenciones o protecciones a capitales o personas extranjeras que no estén disponibles, en igualdad de condiciones, para el ciudadano cubano. La inversión extranjera se considera un complemento de la economía nacional y nunca un sustituto de la libertad de empresa del nacional.
 
@@ -1239,6 +1261,10 @@ Ante flujos migratorios masivos que pongan en riesgo la estabilidad biológica o
     
         i. Se excluye del cómputo del 15% a los titulares de visados de investigación científica, estudiantes universitarios o personal técnico asignado a proyectos estratégicos de interés nacional certificados por el TAT.
 
+        ii. Quedan igualmente excluidos del cómputo porcentual del quince por ciento (15%) y de la restricción por saturación territorial el cónyuge extranjero y los hijos menores de edad dependientes de ciudadanos cubanos, así como el cónyuge y los hijos menores dependientes de residentes extranjeros legales con domicilio registrado y sustento acreditado en la demarcación.
+
+        iii. Límite Anti-Tráfico y Prohibición Absoluta de Injerencia Íntima: Queda terminantemente prohibida cualquier inspección domiciliaria, interrogatorio personal o auditoría estatal sobre la vida íntima o cohabitación física de la pareja (Artículos 59.4 y 59.13). El cese de la exención prioritaria aquí dispuesta procederá exclusivamente por dos supuestos objetivos sin escrutinio doméstico: (A) sentencia firme que pruebe contraprestación dineraria ilícita o venta mercantil del trámite migratorio (tráfico de estatus); o (B) en el caso de ciudadanos o residentes que disuelvan y contraigan sucesivos Contratos de Unión Soberana con ciudadanos extranjeros distintos en intervalos inferiores a veinticuatro (24) meses de forma reiterada, supuesto en el cual el nuevo vínculo conservará plena validez civil, pero se tramitará sujeto al cupo ordinario sin preferencia de exención territorial.
+
     c)  **Incompatibilidad de Lealtades en el Mando:** Se prohíbe el ejercicio de cargos de Alta Jerarquía (TDC, TAT, Presidencia, Comandos Militares) a ciudadanos que posean doble nacionalidad o vínculos contractuales con potencias extranjeras. La gestión de la República requiere una lealtad indivisible. El hallazgo de una ciudadanía extranjera oculta en un funcionario será causa de destitución por **Simulación de Soberanía (Art. 117)**.
 
     d)  **Cláusula de Expulsión por Incompatibilidad Civil:** El extranjero residente que participe en actividades destinadas a la reinstauración del colectivismo, la imposición de leyes religiosas sobre la ley civil, o el sabotaje de la propiedad privada, perderá de pleno derecho su permiso de estancia y será deportado de forma expedita, con prohibición de reingreso permanente. La República es un santuario de libertad, no un refugio para sus enemigos.
@@ -1249,11 +1275,15 @@ Ante flujos migratorios masivos que pongan en riesgo la estabilidad biológica o
 
     b)  **Mecánica de Ejecución (El Embargo PCSC):** Dado que el extranjero carece de Acciones Soberanas (AS) para la deducción automática, el Registro Nacional Soberano (RNS) ejecutará el cobro de las indemnizaciones y multas directamente sobre los fondos vinculados a su Pasaporte de Ciudadanía Soberana y Comercial (PCSC), sus tarjetas de crédito internacionales registradas al ingreso, o sus Acciones de Mercado (AM) si fuere inversor.
 
-    c)  Bloqueo Migratorio Automático (Arraigo por Deuda Civil): En caso de que los fondos digitales del extranjero sean insuficientes para cubrir la totalidad del daño causado por él o por los menores a su cargo, el RNS emitirá de forma automática una Alerta de Retención Migratoria. Queda constitucionalmente prohibida la salida del país del infractor hasta que la deuda civil con el Estado, el Municipio o el ciudadano afectado sea saldada en su totalidad. La República no subsidia el turismo depredador ni la incivilidad foránea.
+    c) **Garantía Preventiva al Ingreso, Subrogación Indemnizatoria y Proscripción de la Prisión Civil por Insolvencia:**
 
-        i.  **Excepción por Reciprocidad y Ejecución Transnacional:** Se exceptúa de la retención física a las personas nacionales o residentes de Estados que mantengan Tratados de Reciprocidad en Justicia Civil y Devolución de Activos (Art. 20.8) vigentes con la República. En estos casos, el RNS transmitirá el expediente de deuda al Buró de Justicia Transnacional (BJT) para su cobro automatizado, retención en origen o embargo transfronterizo en la jurisdicción de destino, permitiendo la salida del territorio sin impunidad del daño.
-
-        ii. **Excepción por seguro:** Los extranjeros que al momento de visitar la nación sus países de origen no mantienen tratados de reciprocidad podrán acudir a aseguradoras (previo a ingresar al país, o antes de suceder el hecho en el interior del país) que cubran sus daños en caso de que estos excedan su capacidad de pago.
+        i. **Garantía Preventiva de Responsabilidad Civil:** Todo ciudadano extranjero no amparado por Tratados de Reciprocidad vigentes (numeral 8) deberá acreditar al activar su PCSC-Temporal la vigencia de una póliza de seguro de responsabilidad civil con cobertura mínima fijada por el TAT, o suscribir en la interfaz de ingreso la cobertura del Fondo de Garantía por Insolvencia de Visitantes, a fin de asegurar el resarcimiento inmediato de eventuales daños a terceros o infraestructuras nacionales.
+        
+        ii. **Indemnización Directa y Proscripción del Arraigo Indefinido por Pobreza:** Si la cuantía del daño civil no doloso excediere los haberes líquidos ejecutables del infractor —preservando siempre su mínimo indispensable de subsistencia biológica— y los topes de su póliza, el Fondo de Garantía resarcirá de inmediato a la víctima privada afectada, subrogándose frente al responsable. Queda terminantemente prohibida la retención migratoria indefinida por insolvencia civil sobrevenida sin dolo.
+        
+        iii. **Límite Excepcional de Retención por Dolo o Ocultamiento Patrimonial:** La restricción temporal de salida del territorio nacional únicamente podrá decretarse mediante resolución motivada del TMDC por un término máximo e improrrogable de treinta (30) días calendario cuando concurran indicios fácticos de dolo, ocultamiento deliberado de activos o tentativa de fuga fraudulenta, al solo efecto de concluir la auditoría patrimonial en el RNS.
+        
+        iv. **Salida Portátil y Autorización Laboral de Redención:** Verificada la insolvencia real sin fraude patrimonial, el extranjero gozará de plena libertad para optar entre: (A) egresar del territorio nacional registrándose el saldo insoluto como Deuda Portátil Ejecutable en el RNS (sujeta a cobro transfronterizo vía BJT o impedimento de reingreso y ejercicio comercial en la República hasta su total cancelación); o (B) solicitar su permanencia voluntaria para extinguir la obligación mediante trabajo lícito, supuesto en el cual quedarán suspendidas las restricciones laborales de turista (numeral 16.a) y el reloj de caducidad (numeral 4.b), habilitándosele un Permiso Transitorio de Redención Laboral en el mercado libre o Rampas de Redignificación (Artículo 151) con retención proporcional que garantice en todo momento su Canasta Básica vital.
 
 19. Del Derecho de Asilo, el Filtro de Seguridad y la Ventana de Supervivencia.
 
@@ -1337,6 +1367,16 @@ Ante flujos migratorios masivos que pongan en riesgo la estabilidad biológica o
         
         ii. Los titulares de esta visa quedan expresamente excluidos del cómputo de saturación territorial del quince por ciento (15%) conforme al Artículo 20.17.b.i, garantizando la libre circulación del conocimiento en la República.
 
+    d) Visado de Estudios, Formación Técnica y Universitaria: Se otorga de forma individual y autónoma a ciudadanos extranjeros admitidos formalmente en universidades nacionales, institutos politécnicos superiores, conservatorios o centros de formación técnica vocacional acreditados en el Registro Nacional Soberano (RNS):
+        
+        i. **Vigencia y Renovación Académica:** Este visado habilita la estancia legal en el territorio nacional por la duración oficial del plan de estudios correspondiente, sujeta a la acreditación anual de matrícula activa y rendimiento académico satisfactorio verificado algorítmicamente por la institución docente en el RNS.
+        
+        ii. **Principio de Autosuficiencia y Cobertura Sanitaria:** El estudiante foráneo deberá acreditar medios propios de sustento registrados a través de su PCSC-Temporal, patrocinio privado institucional o beca académica internacional suficiente para costear sus aranceles de matrícula, estancia y póliza de seguro médico privado (Artículo 20.22.a), quedando estrictamente excluido del acceso a bonos asistenciales o Vouchers financiados por impuestos municipales (Artículos 20.5 y 20.15.a).
+        
+        iii. **Exclusión del Límite Demográfico y Habilitación Laboral Conexa:** Los titulares de este visado quedan expresamente exceptuados del límite de saturación territorial del quince por ciento (15%) previsto en el numeral 17.b.i. Asimismo, se les faculta para ejercer actividades laborales a tiempo parcial o pasantías técnicas remuneradas directamente vinculadas a su área formativa —sin exceder de veinte (20) horas semanales durante el ciclo lectivo—, sujetándose sus ingresos al pago ordinario del Impuesto Único (Flat Tax).
+        
+        iv. **Inoponibilidad para Naturalización y Transmutación Post-Graduación:** El tiempo de estancia acumulado exclusivamente bajo el Visado de Estudios no computará para los plazos de arraigo requeridos para la naturalización (Artículos 19 y 20.16.b). No obstante, al obtener el título académico oficial, el graduado gozará del derecho preferente de transmutar de forma inmediata su estatus a residencia laboral o de inversión conforme al Artículo 20.16.c, iniciando a partir de dicha fecha el cómputo ordinario de arraigo cívico y productivo en la República.   
+
 22. **Del Régimen Contributivo de Salud para Residentes Extranjeros, Estabilización de Urgencia y Filtro de Alta Complejidad:** Sin perjuicio de la prohibición de asistencia graciable no contributiva establecida en el numeral 5 de este artículo, el acceso de los ciudadanos extranjeros al sistema nacional de salud se regirá por el principio de simetría fiscal, gradualidad temporal y salvaguarda humanitaria:
     
     a) **Universalidad de la Estabilización Médica de Urgencia (Día Cero):** Todo ciudadano extranjero presente en el territorio de la República, con independencia de su estatus migratorio o solvencia líquida inmediata, tiene garantizado el acceso inmediato e incondicional a los servicios médicos de urgencia para la estabilización biológica ante riesgo inminente para la vida o trauma agudo. En el caso de turistas y visitantes no residentes (Art. 20.16), el costo íntegro de la atención prestada será liquidado posteriormente contra su seguro médico internacional obligatorio, su PCSC-Temporal o el mecanismo de responsabilidad patrimonial establecido en el numeral 18 de este artículo.
@@ -1356,6 +1396,16 @@ Ante flujos migratorios masivos que pongan en riesgo la estabilidad biológica o
         ii. **Patologías Preexistentes al Ingreso:** Si la dolencia existía con anterioridad al ingreso al territorio nacional dentro de los primeros sesenta (60) meses, su costo será asumido por la póliza privada o por el propio paciente, quedando vedada la financiación pública de turismo médico electivo.
     
         iii. **Excepción por Humanidad:** No obstante lo dispuesto en los sub-incisos precedentes, la Comisión Médica del TAT quedará facultada para autorizar la cobertura por el Fondo Nacional de Alta Complejidad o el Fondo Catastrófico —a título gratuito o mediante crédito retornable sin intereses proporcional a la solvencia del titular en el RNS— cuando concurra Excepción por Humanidad, acreditada objetivamente ante sufrimiento físico grave e intratable, riesgo inminente de invalidez funcional irreversible o imposibilidad clínica o material de traslado para recibir atención en el país de origen del residente.
+
+23. **Del Estatuto del Residente Extranjero No Naturalizado de Larga Data, la Subcuenta de Retiro Portátil y la Protección en la Vejez:** Las disposiciones del presente numeral rigen de manera específica y exclusiva para los ciudadanos extranjeros residentes que, habiendo contribuido lícitamente a la economía nacional, hayan optado por conservar su nacionalidad extranjera sin someterse nunca al proceso de naturalización del Artículo 19:
+    
+    a) **Subcuenta Individual de Retiro Portátil:** Desde el inicio de su residencia laboral o comercial activa bajo el Flat Tax, una fracción técnica fijada por ley orgánica —acreditada como deducción o compensación directa sobre su propio tributo liquidado sin generar doble imposición— ingresará automáticamente en una Subcuenta Individual de Capitalización de Retiro a su nombre en el Registro Nacional Soberano (RNS). Los haberes acumulados en esta subcuenta constituyen patrimonio privado inalienable y cien por ciento (100%) portátil: si el extranjero egresa definitivamente de la República antes o después de su edad de retiro, dispondrá libremente de la totalidad de su capital acumulado sin retención ni confiscación estatal alguna.
+    
+    b) **Estatus de Residente Veterano Arraigado:** Todo extranjero no naturalizado que acredite en el RNS un mínimo de quince (15) años acumulados —reducidos a diez (10) años para nacionales de España e Iberoamérica bajo reciprocidad (numeral 20)— de residencia productiva y tributación efectiva del Flat Tax sin haber sido condenado por delitos graves, adquirirá de pleno derecho la condición vitalicia de Residente Veterano Arraigado.
+    
+    c) **Extinción del Reloj de Caducidad en la Vejez o Incapacidad:** Al alcanzar el Residente Veterano Arraigado la edad de sesenta y cinco (65) años, o al sobrevenir una incapacidad laboral permanente certificada por el TAT, se extinguirá de manera definitiva el reloj de caducidad por inactividad establecido en el numeral 4.b, quedando constitucionalmente prohibida su expulsión o la revocación de su residencia por motivos de edad, jubilación, agotamiento de ahorros o enfermedad.
+    
+    d) **Renta Subsidiaria de Retorno Contributivo (Último Recurso):** En la vejez o incapacidad certificada, el Residente Veterano Arraigado se sostendrá primariamente con los fondos de su Subcuenta Individual de Retiro (inciso a). Únicamente en el supuesto de que, habiendo optado por no naturalizarse y tras acreditar el umbral de años exigido en el inciso b), su subcuenta resultare insuficiente para cubrir la Canasta Básica vital por catástrofe económica o incapacidad temprana sobrevenida, se habilitará una Renta Subsidiaria de Retorno Contributivo o acceso limitado al auxilio vital del Artículo 62, estrictamente acotada y proporcional a la masa histórica de impuestos (Flat Tax) efectivamente aportada por dicho trabajador al erario durante su vida activa en la República.
 
 ------------------------------------------------------------------------
 
@@ -3434,7 +3484,9 @@ El principio de autonomía de la voluntad en el \"Contrato de Unión Soberana\" 
 
     a)  **El Escudo Fiscal Reproductivo (Incentivo Negativo):** Queda proscrita la creación de \"cheques\" o subsidios directos en efectivo por el nacimiento de hijos (pago por procreación). El incentivo demográfico operará exclusivamente como una exención fiscal ampliada. Por cada hijo nacido vivo y registrado, los padres tendrán derecho a deducir un porcentaje adicional inalterable de su base imponible para el cálculo del Impuesto Único Proporcional (Flat Tax), permitiendo a la familia trabajadora retener la mayor parte del fruto de su labor.
 
-    b)  **Requisito de Linaje Soberano (Bloqueo a la Captura Migratoria):** El acceso al Escudo Fiscal Reproductivo y a cualquier otra bonificación demográfica futura, es un derecho exclusivo de los ciudadanos titulares de **Acciones Soberanas (AS)**. Los ciudadanos extranjeros, residentes temporales, asilados o ciudadanos por naturalización individual ordinaria (Artículo 19) que carezcan de la titularidad de Acciones Soberanas (AS), no gozarán de esta exención., no gozarán de esta exención. La expansión demográfica foránea no será financiada, subsidiada ni aliviada fiscalmente por la República.
+    b) **Criterio de Paridad Contributiva y Arraigo Territorial del Menor:** El acceso al Escudo Fiscal Reproductivo (inciso a) corresponderá en igualdad de condiciones a todo contribuyente activo del Impuesto Único (Flat Tax) en el RNS que ostente la condición de ciudadano cubano por nacimiento, Cubano Originario por Adhesión Soberana (Art. 166), ciudadano por naturalización (Art. 19), o residente extranjero contribuyente que haya superado el período de arraigo productivo establecido en el Artículo 16.1.b (doce o veinticuatro meses) o cuyos hijos posean nacionalidad cubana.
+        
+        i. Para la aplicación efectiva de esta exención fiscal, será requisito ineludible que los hijos dependientes que generan el cómputo residan físicamente de manera habitual en el territorio de la República bajo tutela acreditada en el RNS. Quedan terminantemente excluidos de este beneficio fiscal los turistas, transeúntes, asilados no contribuyentes y las deducciones por descendientes domiciliados en el exterior.
 
     c)  **El Usufructo Parental de Crianza (Capitalización Temprana):** Al asignarse la Acción Soberana (AS) al menor en el momento de su nacimiento (Art. 115.2), el flujo de dividendos operará bajo el siguiente algoritmo de protección y fomento demográfico:
 
@@ -5982,7 +6034,7 @@ El acceso a la educación técnica y superior financiada mediante el **Voucher d
 
 1. La Acción Soberana (AS) es un título de propiedad nominativo, inalienable e impignorable, que constituye un **Derecho de Usufructo Soberano Vitalicio** sobre los activos estratégicos de la Nación.
 
-2. **Titularidad Originaria por Nacimiento:** Todo cubano por nacimiento, de conformidad con los criterios y condiciones de arraigo establecidos en el Artículo 16.1 de esta Constitución —así como todo Cubano Originario por Adhesión Soberana bajo las reglas progresivas del Artículo 166—, adquiere el derecho de propiedad sobre el Núcleo Soberano de la Nación, representado en una (1) Acción Soberana (AS) de cada SACA, desde el momento de la consolidación de su inscripción en el Registro Nacional Soberano (RNS), sin costo alguno. Este derecho es personal e intransferible inter vivos. Los derechos políticos asociados a estas acciones permanecerán suspendidos hasta que el titular alcance la mayoría de edad y complete el Servicio Civil de Soberanía (Artículo 111.2).
+2. **Titularidad Originaria por Nacimiento:** Todo cubano por nacimiento, de conformidad con los criterios y condiciones de arraigo establecidos en el Artículo 16.1 de esta Constitución —así como todo Cubano Originario por Adhesión Soberana bajo las reglas progresivas del Artículo 166 así como el ciudadano naturalizado que alcance la Plenitud de Asimilación conforme al régimen vitalicio no heredable del Artículo 19.5—, adquiere el derecho de propiedad sobre el Núcleo Soberano de la Nación, representado en una (1) Acción Soberana (AS) de cada SACA, desde el momento de la consolidación de su inscripción en el Registro Nacional Soberano (RNS), sin costo alguno. Este derecho es personal e intransferible inter vivos. Los derechos políticos asociados a estas acciones permanecerán suspendidos hasta que el titular alcance la mayoría de edad y complete el Servicio Civil de Soberanía (Artículo 111.2).
 
 3. El límite máximo de tenencia de Acciones Soberanas por ciudadano es de cinco (5) acciones por SACA, acumulables únicamente por herencia en línea directa o por designación de tutor legal.
 
@@ -6092,7 +6144,7 @@ El acceso a la educación técnica y superior financiada mediante el **Voucher d
 
 ## Artículo 117. Del Núcleo Soberano Inviolable (Regla del 51%).
 
-1. En toda SACA, al menos el cincuenta y uno por ciento (51%) del capital social con derecho a voto deberá estar permanentemente en manos de ciudadanos cubanos por nacimiento y Cubanos Originarios por Adhesión Soberana (Art. 16.1.f y Art. 166), bajo la forma de Acciones Soberanas.
+1. En toda SACA, al menos el cincuenta y uno por ciento (51%) del capital social con derecho a voto deberá estar permanentemente en manos de ciudadanos cubanos por nacimiento y Cubanos Originarios por Adhesión Soberana (Art. 16.1.f y Art. 166), bajo la forma de Acciones Soberanas y ciudadanos naturalizados en Plenitud de Asimilación (Art. 19.5).
 
 2. Este porcentaje constituye patrimonio nacional inalienable. Los derechos económicos y políticos se rigen por las siguientes reglas de blindaje absoluto:
 
@@ -6305,7 +6357,7 @@ Para los ciudadanos que padezcan discapacidades mentales severas que impidan una
 
 4. **Mecánica de Asignación del Bloque Soberano (AS) en la Mitosis:** El cincuenta y uno por ciento (51%) de la entidad beneficiaria (SACA Hija) quedará bajo la titularidad del Fideicomiso Nacional de Pensiones para su distribución inmediata.
 
-    a)  La prioridad de asignación de estas nuevas Acciones Soberanas corresponderá a los ciudadanos cubanos por nacimiento que no hayan completado su portafolio básico de AS por razones demográficas (nuevos nacimientos bajo el Artículo 16.1 o integraciones territoriales bajo el Pacto de Unión Soberana del Artículo 166).
+    a)  La prioridad de asignación de estas nuevas Acciones Soberanas corresponderá a los ciudadanos cubanos por nacimiento que no hayan completado su portafolio básico de AS por razones demográficas (nuevos nacimientos bajo el Artículo 16.1 o integraciones territoriales bajo el Pacto de Unión Soberana del Artículo 166 o naturalizaciones en Plenitud de Asimilación conforme al Artículo 19.5).
 
     b)  En caso de excedente en el bloque del 51% tras la asignación generacional, dichas acciones permanecerán en la Reserva Generacional, cuyos dividendos se destinarán al Fondo Municipal de Auxilio Mutuo (Art. 62) del municipio donde la nueva entidad fije su sede fiscal.
 
@@ -6317,7 +6369,7 @@ Para los ciudadanos que padezcan discapacidades mentales severas que impidan una
 
 ## Artículo 123. De la Gestión del Excedente y Derecho de Tanteo.
 
-Las acciones que excedan el límite de herencia no pasarán al mercado abierto de forma automática. El Fideicomiso Nacional de Pensiones tendrá derecho de tanteo y retracto preferente para adquirir dicho excedente a valor de mercado y reintegrarlo a la Reserva Generacional. Este mecanismo asegura la disponibilidad de acciones para las nuevas generaciones sin diluir el valor de las existentes.
+Las acciones que excedan el límite de herencia no pasarán al mercado abierto de forma automática. El Fideicomiso Nacional de Pensiones tendrá derecho de tanteo y retracto preferente para adquirir dicho excedente a valor de mercado y reintegrarlo a la Reserva Generacional. Este mecanismo asegura la disponibilidad de acciones para las nuevas generaciones sin diluir el valor de las existentes. La Reserva Generacional proveerá asimismo las asignaciones vitalicias no heredables correspondientes a los naturalizados en Plenitud de Asimilación (Artículo 19.5) y recibirá de pleno derecho la reversión de dichos títulos tras su extinción.
 
 ------------------------------------------------------------------------
 
@@ -7583,7 +7635,7 @@ Dentro de los primeros seis (6) meses tras la entrada en vigor, la Comisión Nac
 
 1.  **Ley Orgánica del Registro Nacional Soberano (RNS):** Protocolos de cifrado, acceso y auditoría de datos.
 
-2.  **Ley Orgánica del Sistema Judicial y Técnico:** Regulación del funcionamiento interno del TDC, TAT y TMDC.
+2.  **Ley Orgánica del Sistema Judicial y Técnico:** Regulación del funcionamiento interno del TDC, TAT y TMDC, así como el Reglamento Técnico de Procedimientos y Excepciones del TAT, el cual establecerá aparte de este texto constitucional los parámetros objetivos, supuestos humanitarios y criterios de evaluación casuística para las prórrogas y excepciones migratorias puntuales previstas en el Artículo 20.10.c y los dictámenes de la Comisión Médica del Artículo 20.22.d, con estricto apego al principio de taxatividad y fricción mínima (Artículos 133.11 y 134.4).
 
 3.  **Ley Orgánica de la SACA:** Estatutos mínimos de transparencia, gobernanza y auditoría internacional.
 

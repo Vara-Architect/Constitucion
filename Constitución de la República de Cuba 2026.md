@@ -881,7 +881,7 @@ c)  **Soberanía de los Afectos:** Ninguna autoridad municipal podrá restringir
 
         ii. Firmar contratos temporales de servicio, transporte y arrendamiento (Art. 53.4).
 
-        iii. Acceder al sistema de salud y emergencias (Art. 20.9.d).
+        iii. Acceder al sistema de salud y estabilización de urgencias vitales en los términos y bajo las reglas de liquidación establecidas en los Artículos 20.22 y 61.7.
 
         iv. Recibir notificaciones del Tribunal de Arbitraje Técnico (TAT) en caso de conflicto.
 
@@ -1336,6 +1336,27 @@ Ante flujos migratorios masivos que pongan en riesgo la estabilidad biológica o
         i. Este estatus faculta el ejercicio de la cátedra e investigación sin requerir convalidaciones burocráticas previas mientras dure el convenio.
         
         ii. Los titulares de esta visa quedan expresamente excluidos del cómputo de saturación territorial del quince por ciento (15%) conforme al Artículo 20.17.b.i, garantizando la libre circulación del conocimiento en la República.
+
+22. **Del Régimen Contributivo de Salud para Residentes Extranjeros, Estabilización de Urgencia y Filtro de Alta Complejidad:** Sin perjuicio de la prohibición de asistencia graciable no contributiva establecida en el numeral 5 de este artículo, el acceso de los ciudadanos extranjeros al sistema nacional de salud se regirá por el principio de simetría fiscal, gradualidad temporal y salvaguarda humanitaria:
+    
+    a) **Universalidad de la Estabilización Médica de Urgencia (Día Cero):** Todo ciudadano extranjero presente en el territorio de la República, con independencia de su estatus migratorio o solvencia líquida inmediata, tiene garantizado el acceso inmediato e incondicional a los servicios médicos de urgencia para la estabilización biológica ante riesgo inminente para la vida o trauma agudo. En el caso de turistas y visitantes no residentes (Art. 20.16), el costo íntegro de la atención prestada será liquidado posteriormente contra su seguro médico internacional obligatorio, su PCSC-Temporal o el mecanismo de responsabilidad patrimonial establecido en el numeral 18 de este artículo.
+    
+    b) **Fase Puente Contributiva de Doble Carril (Meses 0 a 12/24):** Desde el inicio de su residencia productiva y hasta completar el período de arraigo fijado en el inciso c), el trabajador o inversor extranjero operará bajo un régimen sanitario de transición sin doble imposición fiscal:
+    
+        i. **Atención Primaria en Circuito Cerrado:** A partir del primer mes de liquidación efectiva del Impuesto Único (Flat Tax) en el RNS, una fracción proporcional de su tributo activará de inmediato su acceso al Seguro Público Portable Básico (Art. 61.1) para medicina general, prevención y tratamientos ambulatorios ordinarios, en simetría con el régimen de sus descendientes (numeral 9.b).
+    
+        ii. **Póliza Puente de Cobertura Mayor y Crédito Sanitario:*** Para la cobertura de hospitalización mayor, cirugías y alta complejidad durante esta fase inicial, el residente mantendrá vigente una póliza de seguro privada específica para eventos mayores. Además de su deducibilidad como gasto de mantenimiento vital (Art. 43.7), el RNS acreditará mensualmente el valor de la prima básica de dicha póliza como crédito compensatorio directo contra el Flat Tax efectivamente pagado por el titular en el mismo ejercicio fiscal.
+    
+    c) **Paridad Plena Sincronizada (12 / 24 Meses):** Al acreditar en el RNS un período ininterrumpido de veinticuatro (24) meses de residencia productiva y tributación activa —reducido a doce (12) meses para nacionales del Reino de España e Iberoamérica bajo estricta reciprocidad (numeral 20)—, cesará la obligatoriedad de la póliza puente y el residente extranjero adquirirá igualdad plena de derechos con el ciudadano nacional tanto en el Seguro Público Portable (Art. 61.1) como en el acceso ordinario al Fondo Nacional de Alta Complejidad (Art. 61.2).
+    
+    d) **Comisión Médica del TAT, Filtro Anti-Preexistencia (60 Meses) y Excepción por Humanidad:** Toda solicitud de cirugía de alto costo, trasplante o intervención compleja que no implique riesgo inmediato para la vida, formulada durante la fase puente o antes de cumplir sesenta (60) meses de residencia fiscal continua, quedará sometida al dictamen vinculante de una Comisión Arbitral Especializada (CAE) de peritos médicos sorteada por el Tribunal de Arbitraje Técnico (TAT) (Art. 92.2):
+    
+        i. **Patologías Sobrevenidas en Territorio Nacional:** Si la Comisión certifica que la patología se originó con posterioridad al establecimiento de la residencia laboral en la República y el titular ha superado la fase puente (inciso c), la intervención será cubierta íntegramente por el Fondo Nacional de Alta Complejidad en idénticas condiciones que al nacional.
+    
+        ii. **Patologías Preexistentes al Ingreso:** Si la dolencia existía con anterioridad al ingreso al territorio nacional dentro de los primeros sesenta (60) meses, su costo será asumido por la póliza privada o por el propio paciente, quedando vedada la financiación pública de turismo médico electivo.
+    
+        iii. **Excepción por Humanidad:** No obstante lo dispuesto en los sub-incisos precedentes, la Comisión Médica del TAT quedará facultada para autorizar la cobertura por el Fondo Nacional de Alta Complejidad o el Fondo Catastrófico —a título gratuito o mediante crédito retornable sin intereses proporcional a la solvencia del titular en el RNS— cuando concurra Excepción por Humanidad, acreditada objetivamente ante sufrimiento físico grave e intratable, riesgo inminente de invalidez funcional irreversible o imposibilidad clínica o material de traslado para recibir atención en el país de origen del residente.
+
 ------------------------------------------------------------------------
 
 # TÍTULO III DERECHOS FUNDAMENTALES Y GARANTÍAS
@@ -3714,6 +3735,8 @@ c)  **Responsabilidad Civil Objetiva por Diseño:** Si una escuela interna (púb
 5. **De la Rehabilitación del Individuo Post-Coercitivo:** La República reconoce el impacto clínico y el trauma derivado de la permanencia bajo sistemas de control social totalitario. El sistema de salud proveerá protocolos especializados para la rehabilitación de la autonomía personal, el fortalecimiento del juicio crítico y el tratamiento del estrés post-traumático.
 
 6. **Cortafuegos de Voluntariedad y No-Injerencia:** Los servicios mencionados en el inciso anterior serán estrictamente voluntarios. Se prohíbe terminantemente al Estado, bajo pena de Inhabilitación Cívica, Desconexión Fiduciaria y Pérdida de Derechos Políticos del funcionario responsable, utilizar diagnósticos clínicos, psicológicos o psiquiátricos para invalidar el disenso político, imponer programas de \"reorientación\" o recluir a ciudadanos sin una evidencia fáctica de peligro inminente para terceros, validada por el TAT.
+
+7. **De la Estabilización Vital Universal y la Equiparación Progresiva del Residente Contribuyente:** La garantía de acceso al Seguro Público Portable y al Fondo Nacional de Alta Complejidad prevista en los numerales 1 y 2 de este artículo se extenderá de pleno derecho a los residentes extranjeros contribuyentes, con arreglo estricto a los plazos de arraigo fiscal, régimen puente y dictámenes de la Comisión Médica del TAT consagrados en el Artículo 20.22. Asimismo, ningún centro asistencial de la República podrá denegar la atención médica inmediata de estabilización vital a persona alguna en situación de peligro inminente para la vida, con independencia de su nacionalidad o estatus migratorio, procediendo posteriormente a la liquidación económica conforme a la ley.
 
 ------------------------------------------------------------------------
 
